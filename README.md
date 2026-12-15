@@ -143,6 +143,8 @@ Could extend this project with:
 - Other OpenRouter models (pinning a specific :free model instead of openrouter/free)
 - Giving it more functions to call
 - Other codebases (commit your changes before running the agent on a codebase, so you can always revert)
+- Have API key exposed in the shell environment.
+- Configure OPENROUTER_API_KEY.
 
 ## Summary
 
